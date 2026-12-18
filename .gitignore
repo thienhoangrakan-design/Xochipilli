@@ -1,0 +1,33 @@
+# Python / Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller & Release Artifacts
+build/
+dist/
+*.spec
+*.exe
+build_assets/
+
+# Runtime User Save Data & Logs
+save_data/
+save_data.json
+*.log
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
